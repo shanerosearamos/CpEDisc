@@ -12,7 +12,24 @@ namespace TestCpeDisc
         {
             int numOfStudents = 5;
             int[] grades = new int[numOfStudents];
-            Console.Write("Input student grades: ");
+            Console.WriteLine("Input student grades: ");
+            int x = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Input the amount of subjects");
+            int y = Convert.ToInt32(Console.ReadLine());
+
+            for (int i = 0; i < y ; i++)
+            {
+                string[] input = Console.ReadLine().Split(' ');
+
+            }
+
+
+
+
+
+
+
         }
     }
 }
