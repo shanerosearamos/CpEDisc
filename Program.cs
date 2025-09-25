@@ -10,6 +10,9 @@ namespace TestCpeDisc
     {
         static void Main(string[] args)
         {
+            int numOfStudents = 5;
+            int[] grades = new int[numOfStudents];
+            Console.Write("Input student grades: ");
         }
     }
 }
